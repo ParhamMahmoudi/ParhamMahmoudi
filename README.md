@@ -1,86 +1,53 @@
 # Parham Mahmoudi, MD
 
-Physician and neuroscience researcher interested in neuroimaging,
-cognition, and artificial intelligence for neurological disease research.
+**Physician and neuroscience researcher** · Kermanshah, Iran
 
-[Google Scholar](https://scholar.google.com/citations?user=FK0plagAAAAJ&hl=en&oi=ao)
-· [ORCID](https://orcid.org/0009-0005-6506-0420)
-· [Email](mailto:parham.mahmoudi100@gmail.com)
+[Google Scholar](https://scholar.google.com/citations?user=FK0plagAAAAJ&hl=en&oi=ao) · [ORCID](https://orcid.org/0009-0005-6506-0420) · [Email](mailto:parham.mahmoudi100@gmail.com)
 
-## About me
+I use Python and MATLAB for **multimodal neuroimaging, EEG signal processing, and brain connectivity analysis**. I’m interested in using machine learning and deep learning to study neurological disorders, particularly Alzheimer’s disease, multiple sclerosis, and epilepsy.
 
-I hold an MD from Kermanshah University of Medical Sciences (2022)
-and work as a clinical physician at Farabi Hospital's Neurology Center
-in Kermanshah, Iran.
+I joined the **Artificial Intelligence and Deep Learning Center of Iran** as a research intern in November 2026. My current project explores how to apply a pretrained fMRI model to data from a different study.
 
-My research experience includes analyses of structural MRI,
-brain volumetric measures, and cognitive assessments using data
-from the Alzheimer's Disease Neuroimaging Initiative (ADNI).
+## Featured projects
 
-I am interested in connecting clinical questions with computational
-approaches to better understand neurological disorders.
-I am currently developing practical skills in Python,
-EEG analysis, neuroimaging, and machine learning.
+### [SwiFT inference on 4D resting-state fMRI](https://github.com/ParhamMahmoudi/SwiFT-ABIDE-4D-fMRI-Inference)
 
-## Research interests
+This Google Colab notebook applies a SwiFT sex classifier trained on Human Connectome Project data to a single ABIDE I scan. It prepares the 4D image and runs inference on eight windows of 20 volumes each.
 
-- Neuroimaging and biomarkers of Alzheimer's disease
-- Cognitive and behavioral neuroscience
-- AI and machine learning for neurological disease research
-- Computational neuroscience
-- Neuroinflammation
+### [Posterior alpha activity with eyes open and closed](https://github.com/ParhamMahmoudi/eeg-alpha-eyes-open-vs-closed)
 
-## Research experience and ongoing work
+Using Welch’s method in Python, I compared posterior alpha activity (8–13 Hz) in two recordings from one PhysioNet participant. The eyes-closed spectrum peaked near **10 Hz**.
 
-- **ADNI-based research:** MRI volumetric and cognitive biomarker analyses
-  relevant to Alzheimer's disease and mild cognitive impairment.
-- **Evidence synthesis:** Co-author of an accepted systematic review
-  and meta-analysis on automated structural MRI assessment of
-  Alzheimer-related neurodegeneration.
-- **Computational drug discovery:** An ongoing project investigating
-  potential therapeutic targets in multiple sclerosis through
-  molecular docking.
-- **Preclinical neuroscience:** Collaborative work on hippocampal
-  glial responses and neuroinflammation.
+### [Continuous EEG preprocessing in MATLAB](https://github.com/ParhamMahmoudi/eeg-preprocessing)
 
-## Selected publications
-
-- **Cardiovascular Risk Factors, Aging, and Incidence of Dementia
-  (CAIDE) Risk Score and Its Association with Cognitive Performance
-  and Volumetric Brain Measures in Mild Cognitive Impairment.**
-  IBRO Neuroscience Reports, 2026.
-  [DOI](https://doi.org/10.1016/j.ibneur.2025.12.007)
-
-- **The Geometric Signatures of Brain State Transitions:
-  Recursive Informational Curvature Reveals Hidden Dynamics
-  in Primate Cortex.**
-  Neuroscience Insights, 2026.
-  [DOI](https://doi.org/10.1177/26331055261460858)
+I built a pipeline that filters and resamples multichannel EEG, realigns event markers, flags noisy channels, and applies a common average reference.
 
 ## Tools and methods
 
-- **Programming and analysis:** Python, SPSS
-- **Neuroimaging research:** Structural MRI, brain volumetric analysis,
-  neuroimaging biomarkers, ADNI data
-- **Research methods:** Clinical research, scientific writing,
-  systematic reviews and meta-analysis
+| Area | Tools | Methods |
+| --- | --- | --- |
+| EEG | Python, MATLAB, EEGLAB | ICA, ERPs, Welch’s PSD, STFT, coherence, and phase-locking value (PLV) |
+| Structural MRI and fMRI | Python, SPM | Preprocessing, first- and second-level GLMs, and effective connectivity |
+| Functional connectivity | Python, CONN | Seed-based and ROI-to-ROI analyses, ICA, and graph metrics |
+| Diffusion MRI (DTI) | Python, ExploreDTI | Whole-brain tractography and targeted tract analysis |
+| Machine learning | Python | EEG classification, linear and logistic regression, SVMs, decision trees, and SwiFT inference |
+| Health data | SQL, SPSS, Google Looker | Data cleaning, outlier detection, statistical analysis, and visualization |
 
-### Currently developing
+## Clinical and research background
 
-- EEG analysis with MATLAB, EEGLAB, and Python
-- Neuroimaging methods using SPM and CONN
-- Machine-learning approaches for neuroscience
+I earned my **MD at Kermanshah University of Medical Sciences** in 2022. For my thesis, I analyzed data from 1,001 earthquake survivors to study the relationship between sleep, psychological factors, and somatization. I later cared for patients in the neurology emergency department and inpatient wards at Farabi Hospital (2024–2025).
 
-## Education
+I helped draft and revise a paper on dementia risk, brain volumes, and cognition in 226 participants with mild cognitive impairment from the Alzheimer’s Disease Neuroimaging Initiative (ADNI).
 
-**Doctor of Medicine (MD)**  
-Kermanshah University of Medical Sciences, Iran — 2022
+I also use molecular docking to study a potential drug target for multiple sclerosis and collaborate on research into hippocampal glial responses during methamphetamine withdrawal.
 
-## Contact
+## Selected publications
 
-I welcome conversations about shared research interests in
-neuroimaging, cognition, and computational approaches to neuroscience.
+- [Automated Structural MRI Assessment of Medial Temporal and Alzheimer-Related Neurodegeneration: A Systematic Review and Meta-Analysis of Model Performance](https://doi.org/10.1186/s40001-026-05391-9)  
+  *European Journal of Medical Research* (2026)
+- [The Geometric Signatures of Brain State Transitions: Recursive Informational Curvature Reveals Hidden Dynamics in Primate Cortex](https://doi.org/10.1177/26331055261460858)  
+  *Neuroscience Insights* (2026)
+- [Cardiovascular Risk Factors, Aging, and Incidence of Dementia (CAIDE) Risk Score and Its Association with Cognitive Performance and Volumetric Brain Measures in Mild Cognitive Impairment](https://doi.org/10.1016/j.ibneur.2025.12.007)  
+  *IBRO Neuroscience Reports* (2026)
 
-- Email: [parham.mahmoudi100@gmail.com](mailto:parham.mahmoudi100@gmail.com)
-- [Google Scholar](https://scholar.google.com/citations?user=FK0plagAAAAJ&hl=en&oi=ao)
-- [ORCID](https://orcid.org/0009-0005-6506-0420)
+I welcome research collaborations in neuroimaging, EEG signal processing, and computational neuroscience. [Get in touch](mailto:parham.mahmoudi100@gmail.com).
